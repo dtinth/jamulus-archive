@@ -1,7 +1,7 @@
 # Jamulus Usage Dataset Statistics
 
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 ## Dataset Size
-- **Number of rows**: 2,312,873
-- **Total logical bytes**: 309.07 MB (324,084,659 bytes)
+- **Number of rows**: 2,314,132
+- **Total logical bytes**: 309.24 MB (324,256,504 bytes)
